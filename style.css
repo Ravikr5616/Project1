@@ -1,0 +1,703 @@
+@import url("https://fonts.cdnfonts.com/css/netflix-font");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(0, 0, 0);
+}
+
+
+.main {
+  background-image: url("assets/background/bg.jpg");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  position: relative;
+
+}
+
+.main .box {
+  background-color: black;
+  opacity: 0.8;
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  top: 0;
+}
+
+.nav {
+  width: 75%;
+  padding: 20px 0px;
+  display: flex;
+  margin: auto;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.nav img {
+  width: 150px;
+}
+
+.greybtn {
+  padding: 4px 15px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.196);
+  font-family: "Netflix Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.greybtn:hover {
+  background-color: rgba(114, 93, 93, 0.438);
+}
+
+.redbtn {
+  padding: 5px 10px;
+  background-color: #e50914;
+  ;
+  border-radius: 4px;
+  border: none;
+  color: white;
+  font-family: "Netflix Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.btncnt {
+  display: flex;
+  gap: 10px;
+}
+
+.main .hero {
+  height: 80%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.main .hero .hero1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.main .hero .hero1 :nth-child(1) {
+  font-size: 56px;
+  font-weight: 700;
+  font-family: "Netflix Sans", sans-serif;
+}
+
+.main .hero .hero1 :nth-child(2) {
+  font-size: 56px;
+  font-weight: 700;
+  font-family: "Netflix Sans", sans-serif;
+}
+
+.main .hero .hero1 :nth-child(3) {
+  font-size: 20px;
+  font-weight: 600;
+  font-family: "Netflix Sans", sans-serif;
+  padding: 15px 0px;
+}
+
+.main .hero .hero1 div {
+  color: white;
+}
+
+.main .hero .hero2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.main .hero .hero2 div {
+  color: white;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Netflix Sans", sans-serif;
+}
+
+.main .hero .hero2 :nth-child(2) {
+  padding: 15px 0px;
+}
+
+.inputbtn {
+  display: flex;
+  gap: 8px;
+  padding: 7px 0px;
+  /* width: 80vw; */
+  margin: auto;
+}
+
+.main .hero .hero2 .inputbtn input {
+  width: 350px;
+  height: 45px;
+  padding: 5px 10px;
+  background-color: rgba(255, 255, 255, 0.011);
+  border: 1px solid rgba(255, 255, 255, 0.315);
+  border-radius: 4px;
+  color: white;
+}
+
+.main .hero .hero2 .inputbtn input::placeholder {
+  color: rgba(255, 255, 255, 0.614);
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Netflix Sans", sans-serif;
+}
+
+.main .hero .hero2 .inputbtn .start {
+  /* width: 200px; */
+  /* height: 80px; */
+  padding: 18px 35px;
+  font-family: "Netflix Sans", sans-serif;
+  font-size: 18px;
+  font-weight: 550;
+  cursor: pointer;
+}
+
+.main .hero .hero2 .inputbtn .start:hover {
+  background-color: rgb(180, 12, 12);
+}
+
+.curve {
+  width: 100%;
+  height: 100px;
+  border-top: 4px solid #ff0055;
+  border-radius: 50% 50% 0 0;
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  background: black;
+}
+
+.curve::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1200px;
+  height: 100px;
+  background: radial-gradient(circle, #3242d7 0%, transparent 40%);
+  filter: blur(40px);
+  z-index: -1;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  height: auto;
+  margin: auto;
+  /* position: absolute; */
+}
+
+.section h1 {
+  position: relative;
+  top: 130px;
+  left: 120px;
+  color: white;
+  font-size: 30px;
+  width: 60%;
+  font-family: "Netflix Sans", sans-serif;
+  /* font-weight: 500; */
+}
+
+.cards {
+  padding: 150px 50px 10px 50px;
+  display: flex;
+  width: 80%;
+  justify-content: space-around;
+  gap: 20px;
+  align-items: center;
+  margin: auto;
+  overflow: hidden;
+}
+
+.card {
+  position: relative;
+
+}
+
+.card:hover {
+  transform: scale(1.1);
+  transition-duration: 0.5s;
+
+}
+
+.card img {
+  width: 160px;
+  height: 220px;
+  border-radius: 15px;
+}
+
+.longbtn {
+  padding: 50px 7px;
+  border-radius: 7px;
+  margin-left: -25px;
+  border: 1px solid rgba(255, 255, 255, 0);
+}
+
+.longbtn:hover {
+  background-color: rgba(114, 93, 93, 0.438);
+
+}
+
+.rank {
+  font-size: 90px;
+  color: white;
+  position: absolute;
+  bottom: 20px;
+  left: -23px;
+  font-weight: 900;
+}
+
+.section2 {
+  width: 100%;
+}
+
+.section2 h1 {
+  padding: 51px 30px 10px 120px;
+  color: white;
+  font-size: 24px;
+  font-weight: 500;
+  width: 60%;
+  font-family: "Netflix Sans", sans-serif;
+}
+
+
+.section2 .rectbox {
+  display: grid;
+  width: 80%;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  /* background-color: red; */
+  padding: 10px 5px;
+  margin: auto;
+  gap: 10px;
+
+
+}
+
+.section2 .rectbox .rect {
+  height: 290px;
+
+  border-radius: 15px;
+  background-color: #1c1b35;
+  display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+
+}
+
+.section2 .rectbox .rect h2 {
+  color: white;
+  font-family: "Netflix Sans", sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  padding: 20px 15px;
+}
+
+.section2 .rectbox .rect p {
+  color: rgba(255, 255, 255, 0.7);
+  font-family: "Netflix Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  padding: 20px 10px 0px 15px;
+
+}
+
+.FAQ {
+  width: 80%;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+}
+
+.FAQ h2 {
+  color: white;
+  font-family: "Netflix Sans", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  padding-top: 50px;
+}
+
+.faqcontainer {
+  padding-top: 10px;
+  width: 80%;
+  /* height: 300px; */
+  display: grid;
+  grid-template-rows: repeat(6, 1fr);
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 7px;
+
+}
+
+.faqbox {
+  height: 80px;
+  width: 80vw;
+  background-color: #2d2d2d;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+
+}
+
+.faqbox:hover {
+  background-color: #3f3d3d;
+  transition-duration: 0.4s;
+}
+
+.faqbox span {
+  font-family: "Netflix Sans", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: white;
+  padding: 0px 20px;
+}
+
+.inputsec {
+  display: flex;
+  flex-direction: column;
+  width: 80vw;
+  margin: auto;
+  align-items: center;
+  justify-content: center;
+}
+
+.inputsec h3 {
+  color: white;
+  padding-top: 60px;
+  padding-bottom: 15px;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Netflix Sans", sans-serif;
+}
+
+.lastinput input {
+  width: 60vw;
+  height: 40px;
+  padding: 5px 15px;
+  background-color: rgba(255, 255, 255, 0.011);
+  border: 1px solid rgba(255, 255, 255, 0.315);
+  border-radius: 4px;
+  color: white;
+}
+
+.lastinput input::placeholder {
+  color: rgba(255, 255, 255, 0.614);
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Netflix Sans", sans-serif;
+}
+
+.lastredbtn {
+  width: 220px;
+  font-size: 24px;
+  font-weight: 500;
+  font-family: "Netflix Sans", sans-serif;
+}
+
+.redbtn:hover {
+  background-color: rgb(180, 12, 12);
+}
+
+.foot {
+  padding-top: 90px;
+  width: 80vw;
+  margin: auto;
+
+}
+
+.foot h3 {
+  color: rgba(255, 255, 255, 0.7);
+  font-family: "Netflix Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  padding-top: 10px;
+  padding-bottom: 30px;
+  padding-left: 18px;
+}
+
+.foot h3 a {
+  color: rgba(255, 255, 255, 0.7);
+  font-family: "Netflix Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+
+}
+
+.footgrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  padding: 10px 20px;
+}
+
+.footgrid .anc {
+  padding: 10px 0px;
+}
+
+.footgrid .anc a {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+  font-weight: 400;
+  font-family: "Netflix Sans", sans-serif;
+}
+
+.lastgreybtn {
+  margin-top: 50px;
+  margin-left: 20px;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Netflix Sans", sans-serif;
+  padding: 5px 20px;
+  background-color: rgba(255, 255, 255, 0);
+}
+
+.foot .lasth3 {
+  padding: 30px 20px;
+}
+
+.foot h4 {
+  color: rgba(255, 255, 255, 0.5);
+  font-family: "Netflix Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  padding: 10px 10px 90px 20px;
+}
+
+@media screen and (max-width:970px) {
+
+  .lastinput {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .section2 .rectbox{
+  
+    grid-template-columns: repeat(2, 1fr);
+  }
+.main .hero .hero1 :nth-child(1) {
+  font-size: 40px;
+
+
+}
+
+.main .hero .hero1 :nth-child(2) {
+  font-size: 40px;
+
+
+}
+
+.main .hero .hero1 :nth-child(3) {
+  font-size: 15px;
+
+  padding: 5px 0px;
+}
+
+}
+@media screen and (max-width:670px) {
+  .main{
+    height: 500px;
+  }
+  .main .hero .hero1 :nth-child(1) {
+  font-size: 35x;
+
+}
+
+.main .hero .hero1 :nth-child(2) {
+  font-size: 35x;
+
+}
+
+.main .hero .hero1 :nth-child(3) {
+  font-size: 18ppx;
+
+  padding: 5px 0px;
+}
+
+.main .hero .hero2 div {
+  color: white;
+  font-size: 13px;
+
+}
+.main .hero .hero2 .inputbtn input {
+  width: 40vw;
+  height: 40px;
+  padding: 5px 10px;
+
+
+}
+.main .hero .hero2 .inputbtn .start {
+  /* width: 200px; */
+  /* height: 80px; */
+  padding: 8px 15px;
+  font-family: "Netflix Sans", sans-serif;
+  font-size: 18px;
+  font-weight: 550;
+  cursor: pointer;
+}
+.firstgrey{
+  font-size: 11px;
+  padding: 8px 16px;
+}
+.firstred{
+  font-size: 11px;
+  padding: 8px 16px;
+}
+.card{
+  justify-content: flex-start;
+}
+.card img {
+  width: 100px;
+  height: 150px;
+  border-radius: 15px;
+}
+.rank {
+  font-size: 40px;
+  color: white;
+  position: absolute;
+  bottom: 25px;
+  left: -10px;
+  font-weight: 900;
+}
+.section h1 {
+  font-size: 14px;
+    top: 90px;
+  left: 60px;
+}
+.section{
+  width: 100%;
+}
+.cards {
+  padding: 90px 50px 10px 50px;
+}
+
+.curve::after {
+ 
+  height: 40px;
+
+}
+
+
+/* .inputbtn{
+  display: flex;
+  flex-direction: column;
+} */
+ 
+
+}
+@media screen and (max-width:500px) {
+
+  .main{
+    width: 100%;
+  }
+.main .hero .hero1 :nth-child(1) {
+  font-size: 33px;
+ 
+
+}
+
+.main .hero .hero1 :nth-child(2) {
+  font-size: 33px;
+
+}
+
+.main .hero .hero1 :nth-child(3) {
+  font-size: 18px;
+  padding: 5px 25px;
+  
+}
+.main .hero .hero2 div {
+  color: white;
+  font-size: 22px;
+  padding: 5px 20px;
+  white-space: normal;
+  text-align: center;
+}
+.firstgrey{
+  font-size: 10px;
+  padding: 5px 10px;
+}
+.firstred{
+  font-size: 10px;
+  padding: 5px 10px;
+}
+.firstinput{
+  flex-direction: column;
+}
+.main .hero .hero2 .inputbtn  {
+  justify-content: center;
+  align-items: center;
+}
+.main .hero .hero2 .inputbtn input {
+  width: 70vw;
+  height: 30px;
+  padding: 5px 10px;
+ 
+}
+.main .hero .hero2 .inputbtn .start {
+   padding: 12px 10px;
+   font-size: 15px;
+   width: 140px;
+
+}
+  .section2 .rectbox{
+  
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .section2 .rectbox .rect {
+  height: 210px;
+}
+
+    .section2 h1{
+      font-size: 20px;
+      width: 100%;
+       padding: 51px 30px 10px 42px;
+    }
+.nav{
+  width: 90%;
+}
+.nav img{
+  width: 80px;
+}
+.footgrid{
+  grid-template-columns: repeat(1, 1fr);
+}
+.lastredbtn{
+  font-size: 10px;
+  width: 80px;
+  height: 30px;
+}
+.faqcontainer .faqbox{
+  width: 80vw;
+}
+.FAQ h2{
+  font-size: 18px;
+}
+.faqcontainer .faqbox span{
+font-size: 15px;
+}
+}
